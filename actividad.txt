@@ -1,0 +1,16 @@
+Base de datos de una agencia de autos
+Debe contener las siguientes tablas:
+
+marca
+modelo
+puertas
+segmento
+vendedor 
+comprador 
+compra 
+seguros 
+costo del auto 
+
+Tambien hacer el mmodelo entidad relacion de la base de datos 
+entidad 
+relaciones 
